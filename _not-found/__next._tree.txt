@@ -1,0 +1,4 @@
+:HL["/viver-bem/_next/static/chunks/3teqknrlk_5p3.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"TlUv_eEFhw3EJl2__4Bkc","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
