@@ -1,6 +1,6 @@
-:HL["/viver-bem/_next/static/chunks/3teqknrlk_5p3.css","style"]
+:HL["/viver-bem/_next/static/chunks/0mlj2oljt-tt3.css","style"]
 :HL["/viver-bem/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/viver-bem/_next/static/media/e09a3b91bd741a49-s.p.1lywp3x9jvm8e.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"painel","h":64,"c":"$Q2"}]]
-0:{"b":"pYAjV_XN2HBjUZDwIG0xY","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"MrYBcMFdevU0flt1BVyZp","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
