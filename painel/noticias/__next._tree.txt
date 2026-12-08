@@ -1,7 +1,7 @@
-:HL["/viver-bem/_next/static/chunks/34wi512sojp2k.css","style"]
+:HL["/viver-bem/_next/static/chunks/3vgj3clni8qvd.css","style"]
 :HL["/viver-bem/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/viver-bem/_next/static/media/e09a3b91bd741a49-s.p.1lywp3x9jvm8e.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"noticias","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"painel","h":32,"c":"$Q2"}]]
-0:{"b":"HexNdbc2LoxHje1fYJIsk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"kNosd_-LOKq_3GbvTfIXQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

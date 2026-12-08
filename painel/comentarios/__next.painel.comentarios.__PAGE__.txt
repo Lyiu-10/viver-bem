@@ -2,7 +2,7 @@
 4:"/viver-bem/_next/static/chunks/02omy-e8tj0ri.js"
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
-b:"/viver-bem/_next/static/chunks/2ftbs-p4e0-15.js"
+b:"/viver-bem/_next/static/chunks/2g4zkygp5fcv6.js"
 c:"/viver-bem/_next/static/chunks/3nlbvv8i843g4.js"
 d:I[59049,["$4","$b","$c"],"Fila"]
 e:I[97367,["$4"],"OutletBoundary"]
@@ -18,7 +18,7 @@ f:"$Sreact.suspense"
 a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$Ld",null,{}],[["$","script","script-0",{"src":"/viver-bem/_next/static/chunks/3nlbvv8i843g4.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
 2:[["children",{"s":"comentarios","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":"painel","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3f6f3"}],["$","meta","3",{"name":"color-scheme","content":"only light"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Comentários · Painel · Viver Bem Oncologia"}],["$","meta","1",{"name":"description","content":"Leitura diária sobre câncer, com calma e em linguagem simples, para quem vive, cuida e trata."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/viver-bem/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L16","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"HexNdbc2LoxHje1fYJIsk"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3f6f3"}],["$","meta","3",{"name":"color-scheme","content":"only light"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Comentários · Painel · Viver Bem Oncologia"}],["$","meta","1",{"name":"description","content":"Leitura diária sobre câncer, com calma e em linguagem simples, para quem vive, cuida e trata."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/viver-bem/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L16","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"kNosd_-LOKq_3GbvTfIXQ"}
 10:null
 18:true
 9:300
