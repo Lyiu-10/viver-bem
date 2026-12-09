@@ -4,4 +4,4 @@
 :HL["/viver-bem/_next/static/chunks/3imqo_ephw461.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(leitor)","h":96,"c":"$Q2"}]]
-0:{"b":"uGbskZWPjtQZiCDUQffBF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"IYiOAZT_qHtMeRvzfddPZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
