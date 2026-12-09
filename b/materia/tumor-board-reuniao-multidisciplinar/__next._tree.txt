@@ -1,4 +1,4 @@
-:HL["/viver-bem/_next/static/chunks/2ye60mb1vek9b.css","style"]
+:HL["/viver-bem/_next/static/chunks/3m66rf5jqe8vk.css","style"]
 :HL["/viver-bem/_next/static/chunks/3jd28z5mqtq5m.css","style"]
 :HL["/viver-bem/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/viver-bem/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"tumor-board-reuniao-multidisciplinar","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"materia","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"b","h":96,"c":"$Q2"}]]
-0:{"b":"IYiOAZT_qHtMeRvzfddPZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ZgKyQ8wDZRCPXwKSOyQjD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
