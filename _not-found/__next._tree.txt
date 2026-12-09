@@ -1,4 +1,4 @@
-:HL["/viver-bem/_next/static/chunks/10tglst8ad-6m.css","style"]
+:HL["/viver-bem/_next/static/chunks/3kmu-q9qorn2i.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"dxGq0Kck9Uk6O0Jk_jXd8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"niEqoix7bZxqInAJCnhv5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
